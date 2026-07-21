@@ -1,14 +1,15 @@
-const year = document.querySelector("[data-year]");
-const header = document.querySelector("[data-header]");
+document.getElementById("year").textContent = new Date().getFullYear();
 
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
 
-const updateHeader = () => {
-  if (!header) return;
-  header.classList.toggle("is-scrolled", window.scrollY > 18);
-};
-
-updateHeader();
-window.addEventListener("scroll", updateHeader, { passive: true });
+document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));

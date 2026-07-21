@@ -1,220 +1,150 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>周燡 | 数学与统计个人主页</title>
-    <meta
-      name="description"
-      content="周燡的个人主页，展示数学与统计学习背景、金融与行业研究实习经历、数据分析能力和联系方式。"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="周燡的个人网站 - 数学与统计专业，关注行业研究、金融分析与人工智能。" />
+    <meta name="theme-color" content="#f3efe7" />
+    <title>周燡｜数学、研究与投资分析</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="回到首页">
-        <span class="brand-mark">周</span>
-        <span>周燡</span>
-      </a>
-      <nav class="site-nav" aria-label="主导航">
-        <a href="#profile">简介</a>
+    <div class="page-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">ZY<span>.</span></a>
+      <nav aria-label="主导航">
+        <a href="#about">关于</a>
         <a href="#experience">经历</a>
         <a href="#skills">能力</a>
-        <a href="#contact">联系</a>
       </nav>
+      <a class="header-contact" href="mailto:zhouyi2024@126.com">联系我</a>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-overlay"></div>
-        <div class="hero-inner">
-          <p class="eyebrow">Mathematics & Statistics</p>
-          <h1 id="hero-title">周燡</h1>
-          <p class="hero-copy">
-            曼彻斯特大学数学与统计本科生，关注统计分析、行业研究、投资调研与普惠金融。具备银行、投资管理和科技公司的实习经历，能够把数据、业务信息和调研结果整理成清晰的判断与报告。
-          </p>
-          <div class="hero-actions" aria-label="主要操作">
-            <a class="button primary" href="#experience">查看经历</a>
-            <a class="button secondary" href="mailto:zhouyi2024@126.com">邮件联系</a>
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Mathematics · Research · Finance</p>
+          <h1 id="hero-title">用严谨的数学思维，<br />理解复杂的<span>商业世界。</span></h1>
+          <p class="hero-intro">你好，我是周燡，曼彻斯特大学数学与统计专业本科生。关注人工智能、行业研究与金融分析，习惯从数据中建立结构、从变化中寻找答案。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">查看我的经历 <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="mailto:zhouyi2024@126.com">zhouyi2024@126.com <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="hero-snapshot" aria-label="个人概览">
-          <div>
-            <strong>2024 - 2027</strong>
-            <span>曼彻斯特大学</span>
-          </div>
-          <div>
-            <strong>数学与统计</strong>
-            <span>本科在读</span>
-          </div>
-          <div>
-            <strong>金融 / 调研</strong>
-            <span>实习方向</span>
+
+        <aside class="hero-card reveal" aria-label="个人概览">
+          <div class="monogram" aria-hidden="true">燡</div>
+          <div class="status"><i></i> Open to opportunities</div>
+          <dl>
+            <div><dt>所在地</dt><dd>广东 · 汕头</dd></div>
+            <div><dt>学校</dt><dd>University of Manchester</dd></div>
+            <div><dt>预计毕业</dt><dd>2027.06</dd></div>
+          </dl>
+        </aside>
+
+        <div class="hero-index" aria-hidden="true">01</div>
+      </section>
+
+      <section class="ticker" aria-label="关注领域">
+        <div>行业研究 <i>✦</i> 金融分析 <i>✦</i> 人工智能 <i>✦</i> 数据洞察 <i>✦</i> 数学建模 <i>✦</i> 行业研究 <i>✦</i> 金融分析</div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-label reveal"><span>02</span><p>ABOUT</p></div>
+        <div class="about-content reveal">
+          <p class="lead">我相信，优秀的研究不是堆砌信息，而是把纷繁事实整理成<span>清晰、可验证的判断。</span></p>
+          <div class="about-grid">
+            <p>数学与统计训练赋予我严谨的分析框架；在大语言模型行业研究、普惠金融调研与市场研究的实践中，我持续训练从公开信息、行业数据和一线访谈中提炼关键变量的能力。</p>
+            <p>我对技术与商业的交叉地带尤其感兴趣，希望将定量思维、研究能力与真实产业问题结合，持续产出有洞察、有逻辑、能落地的分析。</p>
           </div>
         </div>
       </section>
 
-      <section class="section profile" id="profile" aria-labelledby="profile-title">
-        <div class="section-heading">
-          <p class="eyebrow">Profile</p>
-          <h2 id="profile-title">一个对数据、商业与新事物保持好奇的人</h2>
+      <section class="experience section" id="experience">
+        <div class="section-heading reveal">
+          <div class="section-label"><span>03</span><p>EXPERIENCE</p></div>
+          <h2>研究与实践</h2>
         </div>
-        <div class="profile-grid">
-          <p class="lead">
-            我性格热情开朗，喜欢社交与结识新朋友，也愿意主动探索陌生领域。从高中开始独自在广州学习并保持稳定成绩，这段经历让我形成了较强的学习能力、适应能力和独立解决问题的习惯。
-          </p>
-          <div class="profile-details">
-            <article>
-              <span>Current</span>
-              <strong>曼彻斯特大学 / 数学院</strong>
-              <p>数学与统计本科，主修统计学、概率学、线性代数、常微分方程、向量、数学基础分析、Real Analysis 与 R 语言。</p>
-            </article>
-            <article>
-              <span>Location</span>
-              <strong>广东汕头 / Manchester</strong>
-              <p>具备普通话、粤语、潮汕话和英语沟通能力，可适应跨地域、跨文化学习与协作场景。</p>
-            </article>
-          </div>
-        </div>
-      </section>
 
-      <section class="section experience" id="experience" aria-labelledby="experience-title">
-        <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2 id="experience-title">实习与教育经历</h2>
-        </div>
         <div class="timeline">
-          <article>
-            <time>2025.07 - 2025.08</time>
-            <div>
-              <h3>中国银行 / 普惠金融部实习</h3>
-              <p>
-                协助小组领导实地调研贷款企业财务状况与贷款资质，收集企业营收和实时经营信息，整理形成调研报告，并协助对接政府部门。
-              </p>
+          <article class="experience-item reveal">
+            <div class="experience-meta"><time>2026.07 — 2026.08</time><span>北京</span></div>
+            <div class="experience-body">
+              <p class="company">北京领星资本管理有限公司</p>
+              <h3>行业研究实习</h3>
+              <ul>
+                <li>围绕技术路线、产业链、商业化路径与竞争格局，搭建大语言模型行业分析框架。</li>
+                <li>持续跟踪代表性模型公司的产品迭代、融资估值、客户结构与经营表现。</li>
+                <li>结合公开数据、行业报告及专家观点提炼投资逻辑与风险因素，完成公司深度报告。</li>
+              </ul>
             </div>
+            <div class="experience-number">01</div>
           </article>
-          <article>
-            <time>2024.09 - 2027.06</time>
-            <div>
-              <h3>曼彻斯特大学 / 数学与统计本科</h3>
-              <p>
-                系统学习统计、概率、线性代数、微分方程、Real Analysis 和 R 语言，为数据分析、金融研究和商业判断建立数学基础。
-              </p>
+
+          <article class="experience-item reveal">
+            <div class="experience-meta"><time>2025.07 — 2025.08</time><span>汕头</span></div>
+            <div class="experience-body">
+              <p class="company">中国银行</p>
+              <h3>普惠金融部实习</h3>
+              <ul>
+                <li>参与贷款企业实地调研，协助核查财务状况、经营收入及贷款资质。</li>
+                <li>收集企业实时经营信息并整理形成调研报告，协助团队与政府部门对接。</li>
+              </ul>
             </div>
+            <div class="experience-number">02</div>
           </article>
-          <article>
-            <time>2023.07 - 2023.08</time>
-            <div>
-              <h3>汕头市同行科技有限公司 / 市场部助理</h3>
-              <p>
-                参与行业调研，拜访行业资深人员，整理访谈与调研数据，协助制作行业调研报告，并学习公司组织结构和日常运行方式。
-              </p>
+
+          <article class="experience-item reveal">
+            <div class="experience-meta"><time>2023.07 — 2023.08</time><span>汕头</span></div>
+            <div class="experience-body">
+              <p class="company">汕头市同行科技有限公司</p>
+              <h3>市场部助理</h3>
+              <ul>
+                <li>参与行业调研与需求洞察，访谈多位行业资深从业者。</li>
+                <li>整理调研数据并完成行业报告，同时系统了解企业组织与运营方式。</li>
+              </ul>
             </div>
-          </article>
-          <article>
-            <time>2022.07 - 2022.08</time>
-            <div>
-              <h3>广东四相投资管理有限公司 / 投资部实习</h3>
-              <p>
-                协助收集财务报表、市场趋势和公司动态等行业数据，参与行业分析报告和公司调研报告的编写与修改，学习系统呈现调研结果和投资建议。
-              </p>
-            </div>
+            <div class="experience-number">03</div>
           </article>
         </div>
       </section>
 
-      <section class="section focus" aria-labelledby="focus-title">
-        <div class="section-heading">
-          <p class="eyebrow">Focus</p>
-          <h2 id="focus-title">适合展开的方向</h2>
-        </div>
-        <div class="focus-grid">
-          <article>
-            <img
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=82"
-              alt="数据仪表盘和分析图表"
-            />
-            <h3>数据分析</h3>
-            <p>用统计方法和工具整理信息，从数据中提炼结论，并服务于业务判断。</p>
-          </article>
-          <article>
-            <img
-              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=82"
-              alt="桌面上的财务报表和计算工具"
-            />
-            <h3>金融调研</h3>
-            <p>理解财务、市场趋势与企业经营信息，协助完成调研报告和分析材料。</p>
-          </article>
-          <article>
-            <img
-              src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=82"
-              alt="团队围绕电脑讨论项目"
-            />
-            <h3>商务沟通</h3>
-            <p>通过访谈、拜访和跨部门协作收集信息，推动调研和报告工作落地。</p>
-          </article>
+      <section class="education section">
+        <div class="education-card reveal">
+          <div>
+            <p class="card-kicker">EDUCATION · 2024—2027</p>
+            <h2>曼彻斯特大学</h2>
+            <p class="degree">数学与统计 · 本科</p>
+          </div>
+          <p class="coursework">统计学 / 概率学 / 金融数学 / 线性代数 / 线性回归 / 数学分析 / 流体力学</p>
+          <div class="education-mark" aria-hidden="true">M</div>
         </div>
       </section>
 
-      <section class="section skills" id="skills" aria-labelledby="skills-title">
-        <div class="section-heading">
-          <p class="eyebrow">Skills</p>
-          <h2 id="skills-title">能力结构</h2>
+      <section class="skills section" id="skills">
+        <div class="section-heading reveal">
+          <div class="section-label"><span>04</span><p>CAPABILITIES</p></div>
+          <h2>能力与工具</h2>
         </div>
-        <div class="skills-layout">
-          <article class="skill-block">
-            <h3>数学与数据工具</h3>
-            <ul>
-              <li>R 语言、Python、MatLab</li>
-              <li>统计学、概率学、线性代数</li>
-              <li>Word、Excel、PPT 日常办公软件</li>
-            </ul>
-          </article>
-          <article class="skill-block">
-            <h3>调研与报告</h3>
-            <ul>
-              <li>行业数据收集与整理</li>
-              <li>财务报表和市场趋势阅读</li>
-              <li>调研报告、行业分析报告协作撰写</li>
-            </ul>
-          </article>
-          <article class="skill-block">
-            <h3>语言与协作</h3>
-            <ul>
-              <li>普通话、粤语、潮汕话、英语</li>
-              <li>客户拜访与访谈沟通</li>
-              <li>商务流程理解与团队配合</li>
-            </ul>
-          </article>
+        <div class="skill-grid">
+          <article class="skill-card reveal"><span>01</span><h3>研究分析</h3><p>行业框架搭建、公司研究、信息检索、投资逻辑与风险分析</p></article>
+          <article class="skill-card reveal"><span>02</span><h3>数据工具</h3><p>Python、Matlab，用定量工具支持分析、验证与表达</p></article>
+          <article class="skill-card reveal"><span>03</span><h3>语言沟通</h3><p>普通话、粤语、英语；托福 93+，适应跨文化学习与协作</p></article>
         </div>
       </section>
 
-      <section class="section contact" id="contact" aria-labelledby="contact-title">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">欢迎交流实习、研究与合作机会</h2>
-          <p>
-            对金融调研、数据分析、市场研究或相关实习机会感兴趣，欢迎通过邮箱或电话联系。
-          </p>
-        </div>
-        <div class="contact-links" aria-label="联系方式">
-          <a href="mailto:zhouyi2024@126.com">
-            <span>邮箱</span>
-            <strong>zhouyi2024@126.com</strong>
-          </a>
-          <a href="tel:+8613829430660">
-            <span>电话</span>
-            <strong>138 2943 0660</strong>
-          </a>
-        </div>
+      <section class="contact section reveal">
+        <p class="eyebrow"><span></span> LET'S CONNECT</p>
+        <h2>期待与有趣的问题<br />和优秀的人相遇。</h2>
+        <a class="button button-light" href="mailto:zhouyi2024@126.com">发送邮件 <span aria-hidden="true">↗</span></a>
+        <p class="contact-email">zhouyi2024@126.com</p>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>© <span data-year></span> 周燡. All rights reserved.</p>
-      <a href="#top">回到顶部</a>
-    </footer>
-
+    <footer><p>© <span id="year"></span> 周燡</p><a href="#top">回到顶部 ↑</a></footer>
     <script src="script.js"></script>
   </body>
 </html>
